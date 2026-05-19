@@ -1,4 +1,4 @@
-# Zika Early Warning System — LightGBM Model
+# Zika Early Warning System : LightGBM Model
 
 A machine learning pipeline that predicts weekly Zika virus case counts for 6 South American locations (A–F) using historical weather data and dengue fever reports. Built for the Kaggle competition:[Predict Zika Outbreak Cases](https://www.kaggle.com/competitions/predicting-the-next-outbreak/)
 
